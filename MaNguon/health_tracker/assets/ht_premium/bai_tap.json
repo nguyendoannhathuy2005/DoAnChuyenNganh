@@ -1,0 +1,3783 @@
+{
+  "575": {
+    "id": "575",
+    "ten": "Chống đẩy",
+    "en": "Pushups",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [
+      "Vai",
+      "Tay sau"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e575_0",
+      "e575_1"
+    ],
+    "buoc": [
+      "Chống hai tay, giữ đầu và thân thẳng",
+      "Gập khuỷu hạ ngực rồi đẩy lên"
+    ],
+    "nguon": "https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Chống đẩy vào tường"
+  },
+  "569": {
+    "id": "569",
+    "ten": "Chống đẩy hẹp tay",
+    "en": "Push-Ups - Close Triceps Position",
+    "chinh": [
+      "Tay sau"
+    ],
+    "phu": [
+      "Ngực",
+      "Vai"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Trung bình",
+    "anh": [
+      "e569_0",
+      "e569_1"
+    ],
+    "buoc": [
+      "Đặt hai tay gần nhau dưới ngực",
+      "Khép khuỷu khi hạ người rồi đẩy lên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Push-Ups_-_Close_Triceps_Position",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Chống đẩy vào tường"
+  },
+  "568": {
+    "id": "568",
+    "ten": "Chống đẩy rộng tay",
+    "en": "Push-Up Wide",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [
+      "Bụng",
+      "Vai",
+      "Tay sau"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e568_0",
+      "e568_1"
+    ],
+    "buoc": [
+      "Đặt tay rộng hơn vai, siết bụng",
+      "Hạ ngực giữa hai tay rồi đẩy lên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Push-Up_Wide",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Chống đẩy vào tường"
+  },
+  "349": {
+    "id": "349",
+    "ten": "Chống đẩy tay cao",
+    "en": "Incline Push-Up",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [
+      "Vai",
+      "Tay sau"
+    ],
+    "dung_cu": "Bục chắc",
+    "do_kho": "Người mới",
+    "anh": [
+      "e349_0",
+      "e349_1"
+    ],
+    "buoc": [
+      "Chống tay lên bục vững",
+      "Hạ ngực về phía bục rồi đẩy trở lại"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Incline_Push-Up",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Chống đẩy vào tường"
+  },
+  "204": {
+    "id": "204",
+    "ten": "Chống đẩy chân cao",
+    "en": "Decline Push-Up",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [
+      "Vai",
+      "Tay sau"
+    ],
+    "dung_cu": "Bục chắc",
+    "do_kho": "Người mới",
+    "anh": [
+      "e204_0",
+      "e204_1"
+    ],
+    "buoc": [
+      "Đặt chân lên bục thấp, tay dưới vai",
+      "Gập khuỷu hạ ngực rồi đẩy lên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Decline_Push-Up",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Chống đẩy vào tường"
+  },
+  "574": {
+    "id": "574",
+    "ten": "Chống đẩy xoay bên",
+    "en": "Push Up to Side Plank",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [
+      "Bụng",
+      "Vai",
+      "Tay sau"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e574_0",
+      "e574_1"
+    ],
+    "buoc": [
+      "Bắt đầu ở tư thế chống đẩy",
+      "Đẩy lên rồi xoay thân sang bên, đổi bên sau mỗi lần"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Push_Up_to_Side_Plank",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Chống đẩy vào tường"
+  },
+  "44": {
+    "id": "44",
+    "ten": "Đẩy ngực tạ đòn",
+    "en": "Barbell Bench Press - Medium Grip",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [
+      "Vai",
+      "Tay sau"
+    ],
+    "dung_cu": "Tạ đòn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e44_0",
+      "e44_1"
+    ],
+    "buoc": [
+      "Nằm trên ghế, giữ thanh phía trên ngực, có người hỗ trợ",
+      "Hạ thanh có kiểm soát rồi đẩy lên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Bench_Press_-_Medium_Grip",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "53": {
+    "id": "53",
+    "ten": "Đẩy ngực ghế dốc",
+    "en": "Barbell Incline Bench Press - Medium Grip",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [
+      "Vai",
+      "Tay sau"
+    ],
+    "dung_cu": "Tạ đòn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e53_0",
+      "e53_1"
+    ],
+    "buoc": [
+      "Nằm tựa ghế dốc, giữ thanh trên ngực",
+      "Hạ thanh về ngực trên rồi đẩy lên có trợ giúp"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Incline_Bench_Press_-_Medium_Grip",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "223": {
+    "id": "223",
+    "ten": "Đẩy ngực tạ đơn",
+    "en": "Dumbbell Bench Press",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [
+      "Vai",
+      "Tay sau"
+    ],
+    "dung_cu": "Tạ đơn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e223_0",
+      "e223_1"
+    ],
+    "buoc": [
+      "Nằm ngửa trên ghế, giữ hai tạ trên ngực",
+      "Gập khuỷu hạ tạ hai bên rồi đẩy lên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Bench_Press",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "224": {
+    "id": "224",
+    "ten": "Đẩy ngực hai lòng bàn tay đối diện",
+    "en": "Dumbbell Bench Press with Neutral Grip",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [
+      "Vai",
+      "Tay sau"
+    ],
+    "dung_cu": "Tạ đơn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e224_0",
+      "e224_1"
+    ],
+    "buoc": [
+      "Nằm ghế, hai tay cầm tạ hướng vào nhau",
+      "Hạ tạ hai bên thân rồi đẩy lên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Bench_Press_with_Neutral_Grip",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "228": {
+    "id": "228",
+    "ten": "Ép ngực tạ đơn",
+    "en": "Dumbbell Flyes",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đơn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e228_0",
+      "e228_1"
+    ],
+    "buoc": [
+      "Nằm ghế, đưa hai tạ lên trên ngực",
+      "Giữ khuỷu hơi cong, mở tay vừa sức rồi khép lại"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Flyes",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "346": {
+    "id": "346",
+    "ten": "Đẩy tạ đơn ghế dốc",
+    "en": "Incline Dumbbell Press",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [
+      "Vai",
+      "Tay sau"
+    ],
+    "dung_cu": "Tạ đơn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e346_0",
+      "e346_1"
+    ],
+    "buoc": [
+      "Tựa lưng ghế dốc, tạ ngang ngực trên",
+      "Đẩy tạ lên rồi hạ chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Incline_Dumbbell_Press",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "344": {
+    "id": "344",
+    "ten": "Ép ngực ghế dốc",
+    "en": "Incline Dumbbell Flyes",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [
+      "Vai"
+    ],
+    "dung_cu": "Tạ đơn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e344_0",
+      "e344_1"
+    ],
+    "buoc": [
+      "Nằm ghế dốc, tạ trên ngực",
+      "Mở hai cánh tay theo cung tròn rồi khép lại"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Incline_Dumbbell_Flyes",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "110": {
+    "id": "110",
+    "ten": "Ép ngực bằng máy",
+    "en": "Butterfly",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [],
+    "dung_cu": "Máy tập",
+    "do_kho": "Người mới",
+    "anh": [
+      "e110_0",
+      "e110_1"
+    ],
+    "buoc": [
+      "Chỉnh ghế để tay cầm ngang ngực",
+      "Khép hai tay về trước rồi mở chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Butterfly",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "111": {
+    "id": "111",
+    "ten": "Đẩy ngực với cáp",
+    "en": "Cable Chest Press",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [
+      "Vai",
+      "Tay sau"
+    ],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e111_0",
+      "e111_1"
+    ],
+    "buoc": [
+      "Đứng chân trước sau, cầm cáp ngang ngực",
+      "Đẩy hai tay về trước rồi thu về"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cable_Chest_Press",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "112": {
+    "id": "112",
+    "ten": "Ép ngực kéo cáp",
+    "en": "Cable Crossover",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [
+      "Vai"
+    ],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e112_0",
+      "e112_1"
+    ],
+    "buoc": [
+      "Đứng giữa hai ròng rọc, thân hơi nghiêng",
+      "Khép hai tay trước thân rồi mở chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cable_Crossover",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "362": {
+    "id": "362",
+    "ten": "Ép hai lòng bàn tay",
+    "en": "Isometric Chest Squeezes",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [
+      "Vai",
+      "Tay sau"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e362_0",
+      "e362_1"
+    ],
+    "buoc": [
+      "Đưa hai bàn tay chạm nhau trước ngực",
+      "Ép hai tay vào nhau rồi thả lỏng"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Isometric_Chest_Squeezes",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "546": {
+    "id": "546",
+    "ten": "Plank",
+    "en": "Plank",
+    "chinh": [
+      "Bụng"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e546_0",
+      "e546_1"
+    ],
+    "buoc": [
+      "Tựa cẳng tay và mũi chân, khuỷu dưới vai",
+      "Giữ thân thẳng, tránh võng lưng rồi hạ gối"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Plank",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "7": {
+    "id": "7",
+    "ten": "Đạp xe trên không",
+    "en": "Air Bike",
+    "chinh": [
+      "Bụng"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e7_0",
+      "e7_1"
+    ],
+    "buoc": [
+      "Nằm ngửa, nâng gối, đỡ đầu nhẹ",
+      "Xoay vai về gối đối diện khi duỗi chân kia, đổi bên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Air_Bike",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "10": {
+    "id": "10",
+    "ten": "Chạm gót luân phiên",
+    "en": "Alternate Heel Touchers",
+    "chinh": [
+      "Bụng"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e10_0",
+      "e10_1"
+    ],
+    "buoc": [
+      "Nằm ngửa co gối, đặt bàn chân trên sàn",
+      "Nâng nhẹ vai, nghiêng sang từng bên để chạm gót"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Alternate_Heel_Touchers",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "79": {
+    "id": "79",
+    "ten": "Cuộn hông co gối",
+    "en": "Bent-Knee Hip Raise",
+    "chinh": [
+      "Bụng"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e79_0",
+      "e79_1"
+    ],
+    "buoc": [
+      "Nằm ngửa, co gối, đặt tay dọc thân",
+      "Cuộn hông đưa gối về ngực rồi hạ chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Bent-Knee_Hip_Raise",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "183": {
+    "id": "183",
+    "ten": "Gập bụng chéo",
+    "en": "Cross-Body Crunch",
+    "chinh": [
+      "Bụng"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e183_0",
+      "e183_1"
+    ],
+    "buoc": [
+      "Nằm co gối, đặt tay nhẹ sau đầu",
+      "Xoay vai hướng về gối đối diện rồi hạ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cross-Body_Crunch",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "188": {
+    "id": "188",
+    "ten": "Gập bụng tay qua đầu",
+    "en": "Crunch - Hands Overhead",
+    "chinh": [
+      "Bụng"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e188_0",
+      "e188_1"
+    ],
+    "buoc": [
+      "Nằm ngửa co gối, duỗi tay qua đầu",
+      "Nâng vai khỏi sàn rồi hạ, tránh kéo cổ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Crunch_-_Hands_Overhead",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "190": {
+    "id": "190",
+    "ten": "Gập bụng",
+    "en": "Crunches",
+    "chinh": [
+      "Bụng"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e190_0",
+      "e190_1"
+    ],
+    "buoc": [
+      "Nằm ngửa, gập gối và đặt chân vững",
+      "Cuộn nhẹ vai về phía gối rồi hạ chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Crunches",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "193": {
+    "id": "193",
+    "ten": "Duỗi chéo tay chân nằm ngửa",
+    "en": "Dead Bug",
+    "chinh": [
+      "Bụng"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e193_0",
+      "e193_1"
+    ],
+    "buoc": [
+      "Nằm ngửa, nâng tay và co hai gối",
+      "Hạ tay và chân đối diện trong tầm giữ lưng ổn định, đổi bên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dead_Bug",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "257": {
+    "id": "257",
+    "ten": "Khuỷu tay chạm gối",
+    "en": "Elbow to Knee",
+    "chinh": [
+      "Bụng"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e257_0",
+      "e257_1"
+    ],
+    "buoc": [
+      "Nằm ngửa, gác cổ chân lên gối đối diện, hai tay đỡ đầu",
+      "Xoay vai đưa khuỷu về gối đối diện"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Elbow_to_Knee",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "280": {
+    "id": "280",
+    "ten": "Đá chân luân phiên",
+    "en": "Flutter Kicks",
+    "chinh": [
+      "Mông"
+    ],
+    "phu": [
+      "Đùi sau"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e280_0",
+      "e280_1"
+    ],
+    "buoc": [
+      "Nằm ngửa duỗi chân, giữ lưng ổn định",
+      "Nâng hạ từng chân luân phiên với biên độ nhỏ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Flutter_Kicks",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "475": {
+    "id": "475",
+    "ten": "Leo núi tại chỗ",
+    "en": "Mountain Climbers",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [
+      "Ngực",
+      "Đùi sau",
+      "Vai"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e475_0",
+      "e475_1"
+    ],
+    "buoc": [
+      "Chống tay dưới vai, thân thẳng",
+      "Đưa lần lượt từng gối về phía ngực"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Mountain_Climbers",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "113": {
+    "id": "113",
+    "ten": "Gập bụng kéo cáp",
+    "en": "Cable Crunch",
+    "chinh": [
+      "Bụng"
+    ],
+    "phu": [],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e113_0",
+      "e113_1"
+    ],
+    "buoc": [
+      "Quỳ trước cáp cao, giữ dây bên đầu",
+      "Cuộn thân về đùi rồi trở lại có kiểm soát"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cable_Crunch",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "247": {
+    "id": "247",
+    "ten": "Nghiêng thân cầm tạ",
+    "en": "Dumbbell Side Bend",
+    "chinh": [
+      "Bụng"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đơn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e247_0",
+      "e247_1"
+    ],
+    "buoc": [
+      "Đứng thẳng, một tay cầm tạ bên đùi",
+      "Nghiêng nhẹ sang bên rồi về giữa, đổi bên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Side_Bend",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "109": {
+    "id": "109",
+    "ten": "Nâng hông",
+    "en": "Butt Lift (Bridge)",
+    "chinh": [
+      "Mông"
+    ],
+    "phu": [
+      "Đùi sau"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e109_0",
+      "e109_1"
+    ],
+    "buoc": [
+      "Nằm co gối, đặt hai bàn chân trên sàn",
+      "Siết mông nâng hông rồi hạ chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Butt_Lift_Bridge",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "95": {
+    "id": "95",
+    "ten": "Squat không tạ",
+    "en": "Bodyweight Squat",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [
+      "Mông",
+      "Đùi sau"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e95_0",
+      "e95_1"
+    ],
+    "buoc": [
+      "Đứng hai chân rộng vừa phải, bàn chân vững",
+      "Đẩy hông ra sau, gập gối theo hướng mũi chân rồi đứng lên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Bodyweight_Squat",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "96": {
+    "id": "96",
+    "ten": "Chùng chân bước tới",
+    "en": "Bodyweight Walking Lunge",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [
+      "Bắp chân",
+      "Mông",
+      "Đùi sau"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e96_0",
+      "e96_1"
+    ],
+    "buoc": [
+      "Đứng thẳng, bước một chân lên trước",
+      "Hạ hai gối vừa sức, đứng lên và đổi chân"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Bodyweight_Walking_Lunge",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "186": {
+    "id": "186",
+    "ten": "Chùng chân lùi chéo",
+    "en": "Crossover Reverse Lunge",
+    "chinh": [
+      "Lưng dưới"
+    ],
+    "phu": [
+      "Bụng",
+      "Hông ngoài",
+      "Mông",
+      "Đùi sau",
+      "Đùi trước"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Trung bình",
+    "anh": [
+      "e186_0",
+      "e186_1"
+    ],
+    "buoc": [
+      "Đứng thẳng, bước một chân chéo về sau",
+      "Hạ thân có kiểm soát rồi đứng lên, đổi bên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Crossover_Reverse_Lunge",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "303": {
+    "id": "303",
+    "ten": "Đá chân sau",
+    "en": "Glute Kickback",
+    "chinh": [
+      "Mông"
+    ],
+    "phu": [
+      "Đùi sau"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e303_0",
+      "e303_1"
+    ],
+    "buoc": [
+      "Chống tay và gối trên thảm",
+      "Giữ gối cong, nâng một chân ra sau rồi hạ, đổi bên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Glute_Kickback",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "231": {
+    "id": "231",
+    "ten": "Chùng chân với tạ đơn",
+    "en": "Dumbbell Lunges",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [
+      "Bắp chân",
+      "Mông",
+      "Đùi sau"
+    ],
+    "dung_cu": "Tạ đơn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e231_0",
+      "e231_1"
+    ],
+    "buoc": [
+      "Cầm hai tạ dọc thân, bước chân tới",
+      "Hạ hai gối rồi đẩy trở về, đổi chân"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Lunges",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "241": {
+    "id": "241",
+    "ten": "Chùng chân lùi với tạ",
+    "en": "Dumbbell Rear Lunge",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [
+      "Bắp chân",
+      "Mông",
+      "Đùi sau"
+    ],
+    "dung_cu": "Tạ đơn",
+    "do_kho": "Trung bình",
+    "anh": [
+      "e241_0",
+      "e241_1"
+    ],
+    "buoc": [
+      "Cầm hai tạ và bước một chân về sau",
+      "Hạ gối có kiểm soát rồi thu chân"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Rear_Lunge",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "248": {
+    "id": "248",
+    "ten": "Squat tạ đơn",
+    "en": "Dumbbell Squat",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [
+      "Bắp chân",
+      "Mông",
+      "Đùi sau",
+      "Lưng dưới"
+    ],
+    "dung_cu": "Tạ đơn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e248_0",
+      "e248_1"
+    ],
+    "buoc": [
+      "Đứng giữ hai tạ hai bên đùi",
+      "Gập hông và gối rồi đứng thẳng"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Squat",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "64": {
+    "id": "64",
+    "ten": "Squat tạ đòn",
+    "en": "Barbell Squat",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [
+      "Bắp chân",
+      "Mông",
+      "Đùi sau",
+      "Lưng dưới"
+    ],
+    "dung_cu": "Tạ đòn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e64_0",
+      "e64_1"
+    ],
+    "buoc": [
+      "Đặt thanh trên lưng trên trong giá có chốt an toàn",
+      "Hạ hông có kiểm soát rồi đẩy chân đứng lên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Squat",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "417": {
+    "id": "417",
+    "ten": "Duỗi gối bằng máy",
+    "en": "Leg Extensions",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [],
+    "dung_cu": "Máy tập",
+    "do_kho": "Người mới",
+    "anh": [
+      "e417_0",
+      "e417_1"
+    ],
+    "buoc": [
+      "Ngồi tựa lưng, chỉnh trục máy ngang gối",
+      "Duỗi gối nâng đệm rồi hạ từ từ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Leg_Extensions",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "419": {
+    "id": "419",
+    "ten": "Đạp chân bằng máy",
+    "en": "Leg Press",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [
+      "Bắp chân",
+      "Mông",
+      "Đùi sau"
+    ],
+    "dung_cu": "Máy tập",
+    "do_kho": "Người mới",
+    "anh": [
+      "e419_0",
+      "e419_1"
+    ],
+    "buoc": [
+      "Tựa lưng và đặt hai chân lên bàn đạp",
+      "Đẩy bàn đạp, giữ gối mềm rồi thu chân"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Leg_Press",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "455": {
+    "id": "455",
+    "ten": "Gập gối nằm máy",
+    "en": "Lying Leg Curls",
+    "chinh": [
+      "Đùi sau"
+    ],
+    "phu": [],
+    "dung_cu": "Máy tập",
+    "do_kho": "Người mới",
+    "anh": [
+      "e455_0",
+      "e455_1"
+    ],
+    "buoc": [
+      "Nằm sấp, đệm sau cổ chân",
+      "Gập gối kéo đệm lên rồi hạ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Lying_Leg_Curls",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "137": {
+    "id": "137",
+    "ten": "Nhón gót máy đạp chân",
+    "en": "Calf Press On The Leg Press Machine",
+    "chinh": [
+      "Bắp chân"
+    ],
+    "phu": [],
+    "dung_cu": "Máy tập",
+    "do_kho": "Người mới",
+    "anh": [
+      "e137_0",
+      "e137_1"
+    ],
+    "buoc": [
+      "Đặt phần trước bàn chân lên bệ chắc chắn",
+      "Đẩy qua mũi chân rồi hạ gót chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Calf_Press_On_The_Leg_Press_Machine",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "244": {
+    "id": "244",
+    "ten": "Nhón gót ngồi với tạ",
+    "en": "Dumbbell Seated One-Leg Calf Raise",
+    "chinh": [
+      "Bắp chân"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đơn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e244_0",
+      "e244_1"
+    ],
+    "buoc": [
+      "Ngồi, đặt tạ trên đùi gần gối",
+      "Nâng gót rồi hạ từ từ, đổi chân"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Seated_One-Leg_Calf_Raise",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "58": {
+    "id": "58",
+    "ten": "Nhón gót ngồi tạ đòn",
+    "en": "Barbell Seated Calf Raise",
+    "chinh": [
+      "Bắp chân"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đòn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e58_0",
+      "e58_1"
+    ],
+    "buoc": [
+      "Ngồi và đặt thanh có đệm trên đùi",
+      "Nâng hai gót rồi hạ có kiểm soát"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Seated_Calf_Raise",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "39": {
+    "id": "39",
+    "ten": "Khép chân với dây",
+    "en": "Band Hip Adductions",
+    "chinh": [
+      "Đùi trong"
+    ],
+    "phu": [],
+    "dung_cu": "Dây đàn hồi",
+    "do_kho": "Người mới",
+    "anh": [
+      "e39_0",
+      "e39_1"
+    ],
+    "buoc": [
+      "Cố định dây quanh cổ chân, vịn điểm tựa",
+      "Kéo chân về giữa rồi thả chậm, đổi chân"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Band_Hip_Adductions",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "37": {
+    "id": "37",
+    "ten": "Gập hông với dây",
+    "en": "Band Good Morning",
+    "chinh": [
+      "Đùi sau"
+    ],
+    "phu": [
+      "Mông",
+      "Lưng dưới"
+    ],
+    "dung_cu": "Dây đàn hồi",
+    "do_kho": "Người mới",
+    "anh": [
+      "e37_0",
+      "e37_1"
+    ],
+    "buoc": [
+      "Giữ dây ổn định, gối hơi cong",
+      "Đẩy hông về sau, lưng trung lập rồi đứng lên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Band_Good_Morning",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "329": {
+    "id": "329",
+    "ten": "Nâng hông với dây",
+    "en": "Hip Lift with Band",
+    "chinh": [
+      "Mông"
+    ],
+    "phu": [
+      "Bắp chân",
+      "Đùi sau"
+    ],
+    "dung_cu": "Dây đàn hồi",
+    "do_kho": "Người mới",
+    "anh": [
+      "e329_0",
+      "e329_1"
+    ],
+    "buoc": [
+      "Nằm ngửa co gối, cố định dây ngang hông",
+      "Đẩy hông lên chống lực dây rồi hạ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Hip_Lift_with_Band",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "327": {
+    "id": "327",
+    "ten": "Duỗi hông với dây",
+    "en": "Hip Extension with Bands",
+    "chinh": [
+      "Mông"
+    ],
+    "phu": [
+      "Đùi sau"
+    ],
+    "dung_cu": "Dây đàn hồi",
+    "do_kho": "Người mới",
+    "anh": [
+      "e327_0",
+      "e327_1"
+    ],
+    "buoc": [
+      "Đứng vịn, buộc dây chắc ở cổ chân",
+      "Đưa chân ra sau, giữ thân ổn định rồi thu về"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Hip_Extension_with_Bands",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "328": {
+    "id": "328",
+    "ten": "Nâng gối với dây đàn hồi",
+    "en": "Hip Flexion with Band",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [],
+    "dung_cu": "Dây đàn hồi",
+    "do_kho": "Người mới",
+    "anh": [
+      "e328_0",
+      "e328_1"
+    ],
+    "buoc": [
+      "Đứng vịn, dây kéo từ sau cổ chân",
+      "Nâng gối về trước rồi trở lại"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Hip_Flexion_with_Band",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "9": {
+    "id": "9",
+    "ten": "Cuốn búa luân phiên",
+    "en": "Alternate Hammer Curl",
+    "chinh": [
+      "Tay trước"
+    ],
+    "phu": [
+      "Cẳng tay"
+    ],
+    "dung_cu": "Tạ đơn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e9_0",
+      "e9_1"
+    ],
+    "buoc": [
+      "Cầm tạ hai bên, lòng bàn tay hướng nhau",
+      "Gập từng khuỷu đưa tạ lên rồi hạ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Alternate_Hammer_Curl",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "11": {
+    "id": "11",
+    "ten": "Cuốn tạ luân phiên ghế dốc",
+    "en": "Alternate Incline Dumbbell Curl",
+    "chinh": [
+      "Tay trước"
+    ],
+    "phu": [
+      "Cẳng tay"
+    ],
+    "dung_cu": "Tạ đơn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e11_0",
+      "e11_1"
+    ],
+    "buoc": [
+      "Ngồi tựa ghế dốc, hai tay thả dọc",
+      "Gập từng khuỷu nâng tạ rồi hạ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Alternate_Incline_Dumbbell_Curl",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "45": {
+    "id": "45",
+    "ten": "Cuốn tay tạ đòn",
+    "en": "Barbell Curl",
+    "chinh": [
+      "Tay trước"
+    ],
+    "phu": [
+      "Cẳng tay"
+    ],
+    "dung_cu": "Tạ đòn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e45_0",
+      "e45_1"
+    ],
+    "buoc": [
+      "Đứng thẳng, nắm thanh ngửa tay",
+      "Giữ khuỷu gần sườn, cuốn thanh lên rồi hạ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Curl",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "115": {
+    "id": "115",
+    "ten": "Cuốn búa dây cáp",
+    "en": "Cable Hammer Curls - Rope Attachment",
+    "chinh": [
+      "Tay trước"
+    ],
+    "phu": [],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e115_0",
+      "e115_1"
+    ],
+    "buoc": [
+      "Cầm hai đầu dây cáp thấp",
+      "Gập khuỷu kéo dây lên rồi hạ chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cable_Hammer_Curls_-_Rope_Attachment",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "124": {
+    "id": "124",
+    "ten": "Cuốn tay trên đệm với cáp",
+    "en": "Cable Preacher Curl",
+    "chinh": [
+      "Tay trước"
+    ],
+    "phu": [
+      "Cẳng tay"
+    ],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e124_0",
+      "e124_1"
+    ],
+    "buoc": [
+      "Tựa cánh tay lên đệm, cầm cáp thấp",
+      "Gập khuỷu, hạ chậm mà không nhấc cánh tay"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cable_Preacher_Curl",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "182": {
+    "id": "182",
+    "ten": "Cuốn tay tập trung",
+    "en": "Concentration Curls",
+    "chinh": [
+      "Tay trước"
+    ],
+    "phu": [
+      "Cẳng tay"
+    ],
+    "dung_cu": "Tạ đơn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e182_0",
+      "e182_1"
+    ],
+    "buoc": [
+      "Ngồi, tựa cánh tay vào mặt trong đùi",
+      "Gập khuỷu đưa tạ lên rồi hạ, đổi bên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Concentration_Curls",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "184": {
+    "id": "184",
+    "ten": "Cuốn búa chéo thân",
+    "en": "Cross Body Hammer Curl",
+    "chinh": [
+      "Tay trước"
+    ],
+    "phu": [
+      "Cẳng tay"
+    ],
+    "dung_cu": "Tạ đơn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e184_0",
+      "e184_1"
+    ],
+    "buoc": [
+      "Đứng cầm hai tạ, lòng tay hướng vào thân",
+      "Đưa tạ về vai đối diện rồi hạ, đổi tay"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cross_Body_Hammer_Curl",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "225": {
+    "id": "225",
+    "ten": "Cuốn tạ đơn",
+    "en": "Dumbbell Bicep Curl",
+    "chinh": [
+      "Tay trước"
+    ],
+    "phu": [
+      "Cẳng tay"
+    ],
+    "dung_cu": "Tạ đơn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e225_0",
+      "e225_1"
+    ],
+    "buoc": [
+      "Đứng thẳng, giữ tạ ở hai bên",
+      "Gập hai khuỷu nâng tạ rồi hạ chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Bicep_Curl",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "311": {
+    "id": "311",
+    "ten": "Cuốn búa hai tay",
+    "en": "Hammer Curls",
+    "chinh": [
+      "Tay trước"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đơn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e311_0",
+      "e311_1"
+    ],
+    "buoc": [
+      "Giữ tạ dọc hai bên thân, tay hướng vào nhau",
+      "Gập khuỷu đồng thời rồi duỗi chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Hammer_Curls",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "343": {
+    "id": "343",
+    "ten": "Cuốn tay ghế dốc",
+    "en": "Incline Dumbbell Curl",
+    "chinh": [
+      "Tay trước"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đơn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e343_0",
+      "e343_1"
+    ],
+    "buoc": [
+      "Tựa lưng ghế dốc, thả hai tay",
+      "Cuốn tạ về vai rồi hạ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Incline_Dumbbell_Curl",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "134": {
+    "id": "134",
+    "ten": "Gập cổ tay với cáp",
+    "en": "Cable Wrist Curl",
+    "chinh": [
+      "Cẳng tay"
+    ],
+    "phu": [],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e134_0",
+      "e134_1"
+    ],
+    "buoc": [
+      "Đỡ cẳng tay trên đùi, lòng bàn tay ngửa",
+      "Cuộn cổ tay lên rồi trở về"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cable_Wrist_Curl",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "535": {
+    "id": "535",
+    "ten": "Duỗi cổ tay tạ đơn",
+    "en": "Palms-Down Dumbbell Wrist Curl Over A Bench",
+    "chinh": [
+      "Cẳng tay"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đơn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e535_0",
+      "e535_1"
+    ],
+    "buoc": [
+      "Tựa cẳng tay trên ghế, úp tay",
+      "Nâng mu bàn tay lên rồi hạ nhẹ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "538": {
+    "id": "538",
+    "ten": "Gập cổ tay tạ đơn",
+    "en": "Palms-Up Dumbbell Wrist Curl Over A Bench",
+    "chinh": [
+      "Cẳng tay"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đơn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e538_0",
+      "e538_1"
+    ],
+    "buoc": [
+      "Tựa cẳng tay trên ghế, ngửa tay",
+      "Cuộn tạ bằng cổ tay rồi hạ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "536": {
+    "id": "536",
+    "ten": "Duỗi cổ tay tạ đòn",
+    "en": "Palms-Down Wrist Curl Over A Bench",
+    "chinh": [
+      "Cẳng tay"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đòn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e536_0",
+      "e536_1"
+    ],
+    "buoc": [
+      "Đặt cẳng tay trên ghế, úp tay cầm thanh",
+      "Duỗi cổ tay nâng thanh rồi hạ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Palms-Down_Wrist_Curl_Over_A_Bench",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "537": {
+    "id": "537",
+    "ten": "Gập cổ tay tạ đòn",
+    "en": "Palms-Up Barbell Wrist Curl Over A Bench",
+    "chinh": [
+      "Cẳng tay"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đòn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e537_0",
+      "e537_1"
+    ],
+    "buoc": [
+      "Tựa cẳng tay trên ghế, ngửa tay giữ thanh",
+      "Gập cổ tay nâng thanh rồi hạ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Palms-Up_Barbell_Wrist_Curl_Over_A_Bench",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "127": {
+    "id": "127",
+    "ten": "Duỗi tay sau qua đầu với cáp",
+    "en": "Cable Rope Overhead Triceps Extension",
+    "chinh": [
+      "Tay sau"
+    ],
+    "phu": [],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e127_0",
+      "e127_1"
+    ],
+    "buoc": [
+      "Quay lưng về cáp, giữ dây sau đầu",
+      "Giữ cánh tay ổn định, duỗi khuỷu rồi thu về"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cable_Rope_Overhead_Triceps_Extension",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "123": {
+    "id": "123",
+    "ten": "Duỗi tay sau một tay",
+    "en": "Cable One Arm Tricep Extension",
+    "chinh": [
+      "Tay sau"
+    ],
+    "phu": [],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e123_0",
+      "e123_1"
+    ],
+    "buoc": [
+      "Đứng trước cáp cao, giữ khuỷu sát thân",
+      "Duỗi tay xuống rồi gập lại, đổi bên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cable_One_Arm_Tricep_Extension",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "838": {
+    "id": "838",
+    "ten": "Đẩy cáp tay sau",
+    "en": "Triceps Pushdown",
+    "chinh": [
+      "Tay sau"
+    ],
+    "phu": [],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e838_0",
+      "e838_1"
+    ],
+    "buoc": [
+      "Nắm thanh cáp cao, khuỷu sát sườn",
+      "Đẩy thanh xuống rồi thu lại chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Triceps_Pushdown",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "839": {
+    "id": "839",
+    "ten": "Đẩy dây thừng tay sau",
+    "en": "Triceps Pushdown - Rope Attachment",
+    "chinh": [
+      "Tay sau"
+    ],
+    "phu": [],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e839_0",
+      "e839_1"
+    ],
+    "buoc": [
+      "Cầm hai đầu dây, giữ khuỷu sát thân",
+      "Duỗi tay xuống và tách nhẹ hai đầu dây"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Triceps_Pushdown_-_Rope_Attachment",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "599": {
+    "id": "599",
+    "ten": "Đẩy cáp ngửa tay",
+    "en": "Reverse Grip Triceps Pushdown",
+    "chinh": [
+      "Tay sau"
+    ],
+    "phu": [],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e599_0",
+      "e599_1"
+    ],
+    "buoc": [
+      "Ngửa bàn tay nắm thanh cáp",
+      "Duỗi khuỷu đẩy xuống, thu về chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Reverse_Grip_Triceps_Pushdown",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "172": {
+    "id": "172",
+    "ten": "Đẩy tạ đòn hẹp tay",
+    "en": "Close-Grip Barbell Bench Press",
+    "chinh": [
+      "Tay sau"
+    ],
+    "phu": [
+      "Ngực",
+      "Vai"
+    ],
+    "dung_cu": "Tạ đòn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e172_0",
+      "e172_1"
+    ],
+    "buoc": [
+      "Nằm ghế, nắm thanh gần bằng vai có người hỗ trợ",
+      "Hạ thanh về ngực, giữ khuỷu gần thân rồi đẩy lên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Close-Grip_Barbell_Bench_Press",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "245": {
+    "id": "245",
+    "ten": "Đẩy vai tạ đơn",
+    "en": "Dumbbell Shoulder Press",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [
+      "Tay sau"
+    ],
+    "dung_cu": "Tạ đơn và ghế",
+    "do_kho": "Trung bình",
+    "anh": [
+      "e245_0",
+      "e245_1"
+    ],
+    "buoc": [
+      "Ngồi tựa lưng, hai tạ ngang vai",
+      "Đẩy tạ lên trên và hạ từ từ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Shoulder_Press",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "236": {
+    "id": "236",
+    "ten": "Đẩy vai một tay",
+    "en": "Dumbbell One-Arm Shoulder Press",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [
+      "Tay sau"
+    ],
+    "dung_cu": "Tạ đơn",
+    "do_kho": "Trung bình",
+    "anh": [
+      "e236_0",
+      "e236_1"
+    ],
+    "buoc": [
+      "Giữ một tạ ngang vai, thân thẳng",
+      "Đẩy tạ lên rồi hạ, đổi tay"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_One-Arm_Shoulder_Press",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "674": {
+    "id": "674",
+    "ten": "Dang tay ngang",
+    "en": "Side Lateral Raise",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đơn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e674_0",
+      "e674_1"
+    ],
+    "buoc": [
+      "Cầm hai tạ nhẹ bên đùi",
+      "Nâng hai tay sang bên đến tầm vai rồi hạ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Side_Lateral_Raise",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "660": {
+    "id": "660",
+    "ten": "Dang tay ngang khi ngồi",
+    "en": "Seated Side Lateral Raise",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đơn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e660_0",
+      "e660_1"
+    ],
+    "buoc": [
+      "Ngồi vững, giữ hai tạ hai bên",
+      "Nâng hai tay ngang vai rồi hạ chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Seated_Side_Lateral_Raise",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "292": {
+    "id": "292",
+    "ten": "Nâng tạ trước luân phiên",
+    "en": "Front Dumbbell Raise",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đơn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e292_0",
+      "e292_1"
+    ],
+    "buoc": [
+      "Giữ hai tạ trước đùi",
+      "Nâng từng tay về trước ngang vai rồi hạ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Front_Dumbbell_Raise",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "299": {
+    "id": "299",
+    "ten": "Nâng hai tạ ra trước",
+    "en": "Front Two-Dumbbell Raise",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đơn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e299_0",
+      "e299_1"
+    ],
+    "buoc": [
+      "Hai tay cầm tạ trước đùi",
+      "Nâng đồng thời đến ngang vai rồi hạ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Front_Two-Dumbbell_Raise",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "246": {
+    "id": "246",
+    "ten": "Nhún vai tạ đơn",
+    "en": "Dumbbell Shrug",
+    "chinh": [
+      "Cơ thang"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đơn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e246_0",
+      "e246_1"
+    ],
+    "buoc": [
+      "Đứng cầm tạ ở hai bên thân",
+      "Nâng vai lên rồi hạ, tránh xoay tròn"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Shrug",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "60": {
+    "id": "60",
+    "ten": "Nhún vai tạ đòn",
+    "en": "Barbell Shrug",
+    "chinh": [
+      "Cơ thang"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đòn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e60_0",
+      "e60_1"
+    ],
+    "buoc": [
+      "Đứng cầm thanh phía trước đùi",
+      "Nâng hai vai thẳng lên rồi thả chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Barbell_Shrug",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "596": {
+    "id": "596",
+    "ten": "Dang tay sau",
+    "en": "Reverse Flyes",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [],
+    "dung_cu": "Tạ đơn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e596_0",
+      "e596_1"
+    ],
+    "buoc": [
+      "Gập hông, giữ lưng trung lập, tay cầm tạ",
+      "Mở hai tay sang bên rồi thu lại"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Reverse_Flyes",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "40": {
+    "id": "40",
+    "ten": "Kéo dây ngang ngực",
+    "en": "Band Pull Apart",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [
+      "Lưng giữa",
+      "Cơ thang"
+    ],
+    "dung_cu": "Dây đàn hồi",
+    "do_kho": "Người mới",
+    "anh": [
+      "e40_0",
+      "e40_1"
+    ],
+    "buoc": [
+      "Duỗi tay trước ngực, giữ dây hai đầu",
+      "Kéo dây sang hai bên rồi thu chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Band_Pull_Apart",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "31": {
+    "id": "31",
+    "ten": "Ép bả vai với dây",
+    "en": "Back Flyes - With Bands",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [
+      "Lưng giữa",
+      "Tay sau"
+    ],
+    "dung_cu": "Dây đàn hồi",
+    "do_kho": "Người mới",
+    "anh": [
+      "e31_0",
+      "e31_1"
+    ],
+    "buoc": [
+      "Cầm hai đầu dây cố định phía trước",
+      "Mở tay sang hai bên, kéo bả vai về nhau"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Back_Flyes_-_With_Bands",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "266": {
+    "id": "266",
+    "ten": "Xoay vai ra ngoài với dây",
+    "en": "External Rotation with Band",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [],
+    "dung_cu": "Dây đàn hồi",
+    "do_kho": "Người mới",
+    "anh": [
+      "e266_0",
+      "e266_1"
+    ],
+    "buoc": [
+      "Gập khuỷu vuông góc, giữ sát thân",
+      "Xoay cẳng tay ra ngoài rồi trở lại"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/External_Rotation_with_Band",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "267": {
+    "id": "267",
+    "ten": "Xoay vai ra ngoài với cáp",
+    "en": "External Rotation with Cable",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e267_0",
+      "e267_1"
+    ],
+    "buoc": [
+      "Đứng cạnh máy cáp, gập khuỷu sát thân",
+      "Xoay cẳng tay ra ngoài rồi thu về"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/External_Rotation_with_Cable",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "131": {
+    "id": "131",
+    "ten": "Dang vai bằng cáp",
+    "en": "Cable Seated Lateral Raise",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [
+      "Lưng giữa",
+      "Cơ thang"
+    ],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e131_0",
+      "e131_1"
+    ],
+    "buoc": [
+      "Đứng cạnh ròng rọc thấp, cầm tay kéo",
+      "Nâng tay sang bên rồi hạ chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cable_Seated_Lateral_Raise",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "290": {
+    "id": "290",
+    "ten": "Nâng tay trước bằng cáp",
+    "en": "Front Cable Raise",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e290_0",
+      "e290_1"
+    ],
+    "buoc": [
+      "Cầm cáp thấp, đứng vững",
+      "Nâng tay về trước đến ngang vai rồi hạ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Front_Cable_Raise",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "85": {
+    "id": "85",
+    "ten": "Kéo hai tạ đơn",
+    "en": "Bent Over Two-Dumbbell Row",
+    "chinh": [
+      "Lưng giữa"
+    ],
+    "phu": [
+      "Tay trước",
+      "Lưng xô",
+      "Vai"
+    ],
+    "dung_cu": "Tạ đơn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e85_0",
+      "e85_1"
+    ],
+    "buoc": [
+      "Gập hông, gối hơi cong, lưng trung lập",
+      "Kéo khuỷu về sau rồi hạ tạ chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Bent_Over_Two-Dumbbell_Row",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "229": {
+    "id": "229",
+    "ten": "Kéo tạ tựa ghế dốc",
+    "en": "Dumbbell Incline Row",
+    "chinh": [
+      "Lưng giữa"
+    ],
+    "phu": [
+      "Tay trước",
+      "Cẳng tay",
+      "Lưng xô",
+      "Vai"
+    ],
+    "dung_cu": "Tạ đơn và ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e229_0",
+      "e229_1"
+    ],
+    "buoc": [
+      "Nằm sấp tựa ngực vào ghế dốc",
+      "Kéo tạ lên cạnh thân rồi hạ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dumbbell_Incline_Row",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "80": {
+    "id": "80",
+    "ten": "Kéo tạ đòn gập người",
+    "en": "Bent Over Barbell Row",
+    "chinh": [
+      "Lưng giữa"
+    ],
+    "phu": [
+      "Tay trước",
+      "Lưng xô",
+      "Vai"
+    ],
+    "dung_cu": "Tạ đòn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e80_0",
+      "e80_1"
+    ],
+    "buoc": [
+      "Gập hông, giữ thanh dưới vai",
+      "Kéo thanh về thân rồi hạ có kiểm soát"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Bent_Over_Barbell_Row",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "634": {
+    "id": "634",
+    "ten": "Kéo cáp ngồi",
+    "en": "Seated Cable Rows",
+    "chinh": [
+      "Lưng giữa"
+    ],
+    "phu": [
+      "Tay trước",
+      "Lưng xô",
+      "Vai"
+    ],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e634_0",
+      "e634_1"
+    ],
+    "buoc": [
+      "Ngồi vững, nắm tay cầm trước thân",
+      "Kéo tay cầm về bụng rồi duỗi tay chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Seated_Cable_Rows",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "871": {
+    "id": "871",
+    "ten": "Kéo xô rộng tay",
+    "en": "Wide-Grip Lat Pulldown",
+    "chinh": [
+      "Lưng xô"
+    ],
+    "phu": [
+      "Tay trước",
+      "Lưng giữa",
+      "Vai"
+    ],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e871_0",
+      "e871_1"
+    ],
+    "buoc": [
+      "Ngồi cố định đùi, nắm thanh rộng",
+      "Kéo thanh về ngực trên rồi trả chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Wide-Grip_Lat_Pulldown",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "177": {
+    "id": "177",
+    "ten": "Kéo xô hẹp tay",
+    "en": "Close-Grip Front Lat Pulldown",
+    "chinh": [
+      "Lưng xô"
+    ],
+    "phu": [
+      "Tay trước",
+      "Lưng giữa",
+      "Vai"
+    ],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e177_0",
+      "e177_1"
+    ],
+    "buoc": [
+      "Ngồi dưới cáp cao, cầm tay kéo hẹp",
+      "Kéo khuỷu về sườn, đưa tay kéo về ngực rồi thả chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Close-Grip_Front_Lat_Pulldown",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "518": {
+    "id": "518",
+    "ten": "Kéo xô một tay",
+    "en": "One Arm Lat Pulldown",
+    "chinh": [
+      "Lưng xô"
+    ],
+    "phu": [
+      "Tay trước",
+      "Lưng giữa"
+    ],
+    "dung_cu": "Máy cáp",
+    "do_kho": "Người mới",
+    "anh": [
+      "e518_0",
+      "e518_1"
+    ],
+    "buoc": [
+      "Giữ tay kéo cáp cao bằng một tay",
+      "Kéo khuỷu xuống sát thân rồi đổi bên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/One_Arm_Lat_Pulldown",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "161": {
+    "id": "161",
+    "ten": "Hít xà ngửa tay",
+    "en": "Chin-Up",
+    "chinh": [
+      "Lưng xô"
+    ],
+    "phu": [
+      "Tay trước",
+      "Cẳng tay",
+      "Lưng giữa"
+    ],
+    "dung_cu": "Xà đơn",
+    "do_kho": "Người mới",
+    "anh": [
+      "e161_0",
+      "e161_1"
+    ],
+    "buoc": [
+      "Nắm chắc xà, lòng tay hướng về mình",
+      "Kéo thân lên không đung đưa rồi hạ có kiểm soát"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Chin-Up",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "36": {
+    "id": "36",
+    "ten": "Hít xà có dây trợ lực",
+    "en": "Band Assisted Pull-Up",
+    "chinh": [
+      "Lưng xô"
+    ],
+    "phu": [
+      "Bụng",
+      "Cẳng tay",
+      "Lưng giữa"
+    ],
+    "dung_cu": "Xà và dây",
+    "do_kho": "Người mới",
+    "anh": [
+      "e36_0",
+      "e36_1"
+    ],
+    "buoc": [
+      "Cố định dây hỗ trợ chắc trên xà",
+      "Kéo người lên rồi hạ chậm có kiểm soát"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Band_Assisted_Pull-Up",
+    "hiep": 2,
+    "lan": 6,
+    "giay": 0,
+    "nghi": 60,
+    "tho": "Thở ra khi dùng lực, hít vào khi trở về.",
+    "loi": "Dùng đà hoặc thả nhanh khi trở về.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm số lần, tập thử động tác với lực nhẹ"
+  },
+  "25": {
+    "id": "25",
+    "ten": "Xoay tay",
+    "en": "Arm Circles",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [
+      "Cơ thang"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e25_0",
+      "e25_1"
+    ],
+    "buoc": [
+      "Đứng thẳng, dang hai tay vừa tầm vai",
+      "Vẽ vòng nhỏ đều rồi đổi chiều"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Arm_Circles",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "20": {
+    "id": "20",
+    "ten": "Xoay cổ chân",
+    "en": "Ankle Circles",
+    "chinh": [
+      "Bắp chân"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e20_0",
+      "e20_1"
+    ],
+    "buoc": [
+      "Ngồi hoặc vịn chắc, nhấc một bàn chân",
+      "Xoay cổ chân chậm, đổi chiều rồi đổi bên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Ankle_Circles",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "21": {
+    "id": "21",
+    "ten": "Giãn mông nằm ngửa",
+    "en": "Ankle On The Knee",
+    "chinh": [
+      "Mông"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e21_0",
+      "e21_1"
+    ],
+    "buoc": [
+      "Nằm ngửa, gác cổ chân lên đùi đối diện",
+      "Kéo đùi về gần thân trong tầm thoải mái"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Ankle_On_The_Knee",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "141": {
+    "id": "141",
+    "ten": "Giãn bắp chân tựa tường",
+    "en": "Calf Stretch Hands Against Wall",
+    "chinh": [
+      "Bắp chân"
+    ],
+    "phu": [],
+    "dung_cu": "Tường",
+    "do_kho": "Người mới",
+    "anh": [
+      "e141_0",
+      "e141_1"
+    ],
+    "buoc": [
+      "Chống hai tay vào tường, bước một chân ra sau",
+      "Giữ gót sau trên sàn, nghiêng nhẹ người tới"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Calf_Stretch_Hands_Against_Wall",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "146": {
+    "id": "146",
+    "ten": "Giãn lưng tư thế mèo",
+    "en": "Cat Stretch",
+    "chinh": [
+      "Lưng dưới"
+    ],
+    "phu": [
+      "Lưng giữa",
+      "Cơ thang"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e146_0",
+      "e146_1"
+    ],
+    "buoc": [
+      "Chống hai tay và gối trên thảm",
+      "Cong lưng từ từ rồi trở lại trung lập"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Cat_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "150": {
+    "id": "150",
+    "ten": "Giãn chân trên ghế",
+    "en": "Chair Leg Extended Stretch",
+    "chinh": [
+      "Đùi sau"
+    ],
+    "phu": [
+      "Đùi trong"
+    ],
+    "dung_cu": "Ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e150_0",
+      "e150_1"
+    ],
+    "buoc": [
+      "Ngồi thẳng, nắm mép ghế hai bên",
+      "Duỗi gối, kéo mũi chân về phía mình rồi mở chân sang bên, thu lại và đổi bên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Chair_Leg_Extended_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "151": {
+    "id": "151",
+    "ten": "Giãn lưng dưới trên ghế",
+    "en": "Chair Lower Back Stretch",
+    "chinh": [
+      "Lưng xô"
+    ],
+    "phu": [
+      "Lưng dưới"
+    ],
+    "dung_cu": "Ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e151_0",
+      "e151_1"
+    ],
+    "buoc": [
+      "Ngồi thẳng, một tay giữ ghế",
+      "Vươn tay kia qua đầu và nghiêng nhẹ sang bên, đổi bên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Chair_Lower_Back_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "153": {
+    "id": "153",
+    "ten": "Giãn thân trên với ghế",
+    "en": "Chair Upper Body Stretch",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [
+      "Tay trước",
+      "Ngực"
+    ],
+    "dung_cu": "Ghế",
+    "do_kho": "Người mới",
+    "anh": [
+      "e153_0",
+      "e153_1"
+    ],
+    "buoc": [
+      "Ngồi sát mép ghế chắc, hai tay giữ lưng ghế",
+      "Duỗi tay, giữ lưng thẳng, đưa nhẹ thân về trước"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Chair_Upper_Body_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "160": {
+    "id": "160",
+    "ten": "Tư thế em bé",
+    "en": "Child's Pose",
+    "chinh": [
+      "Lưng dưới"
+    ],
+    "phu": [
+      "Mông",
+      "Lưng giữa"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e160_0",
+      "e160_1"
+    ],
+    "buoc": [
+      "Quỳ trên thảm, đưa hông về gót",
+      "Duỗi tay về trước và hạ thân trong tầm thoải mái"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Childs_Pose",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "162": {
+    "id": "162",
+    "ten": "Giãn gáy",
+    "en": "Chin To Chest Stretch",
+    "chinh": [
+      "Cổ"
+    ],
+    "phu": [
+      "Cơ thang"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e162_0",
+      "e162_1"
+    ],
+    "buoc": [
+      "Giữ thân thẳng, thả lỏng vai",
+      "Hạ cằm nhẹ về ngực, không kéo đầu"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Chin_To_Chest_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "252": {
+    "id": "252",
+    "ten": "Mở lưng chủ động",
+    "en": "Dynamic Back Stretch",
+    "chinh": [
+      "Lưng xô"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e252_0",
+      "e252_1"
+    ],
+    "buoc": [
+      "Đứng chân rộng bằng vai, giữ hai tay thẳng",
+      "Đánh tay nhẹ lên trước, chỉ tăng biên độ trong tầm dễ chịu"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dynamic_Back_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "253": {
+    "id": "253",
+    "ten": "Mở ngực chủ động",
+    "en": "Dynamic Chest Stretch",
+    "chinh": [
+      "Ngực"
+    ],
+    "phu": [
+      "Lưng giữa"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e253_0",
+      "e253_1"
+    ],
+    "buoc": [
+      "Đứng thẳng, mở hai tay sang bên",
+      "Di chuyển tay ra trước và mở lại chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Dynamic_Chest_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "256": {
+    "id": "256",
+    "ten": "Xoay khuỷu tay",
+    "en": "Elbow Circles",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [
+      "Cơ thang"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e256_0",
+      "e256_1"
+    ],
+    "buoc": [
+      "Đặt các đầu ngón tay gần vai",
+      "Xoay khuỷu theo vòng nhỏ và đổi chiều"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Elbow_Circles",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "331": {
+    "id": "331",
+    "ten": "Ôm gối về ngực",
+    "en": "Hug Knees To Chest",
+    "chinh": [
+      "Lưng dưới"
+    ],
+    "phu": [
+      "Mông"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e331_0",
+      "e331_1"
+    ],
+    "buoc": [
+      "Nằm ngửa co hai chân",
+      "Đỡ phía sau hai đùi, kéo nhẹ về thân rồi thả"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Hug_Knees_To_Chest",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "402": {
+    "id": "402",
+    "ten": "Giãn cẳng tay quỳ",
+    "en": "Kneeling Forearm Stretch",
+    "chinh": [
+      "Cẳng tay"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e402_0",
+      "e402_1"
+    ],
+    "buoc": [
+      "Quỳ, đặt bàn tay trên thảm trong tầm dễ chịu",
+      "Dịch trọng tâm rất nhẹ rồi trở lại"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Kneeling_Forearm_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "489": {
+    "id": "489",
+    "ten": "Giãn đùi trước nằm nghiêng",
+    "en": "On Your Side Quad Stretch",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e489_0",
+      "e489_1"
+    ],
+    "buoc": [
+      "Nằm nghiêng, gập gối chân trên",
+      "Giữ cổ chân, kéo gót nhẹ về mông rồi đổi bên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/On_Your_Side_Quad_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "531": {
+    "id": "531",
+    "ten": "Vươn tay qua đầu",
+    "en": "Overhead Stretch",
+    "chinh": [
+      "Bụng"
+    ],
+    "phu": [
+      "Ngực",
+      "Cẳng tay",
+      "Lưng xô",
+      "Tay sau"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e531_0",
+      "e531_1"
+    ],
+    "buoc": [
+      "Đứng hoặc ngồi thẳng, đan tay",
+      "Vươn tay lên cao, giữ vai thả lỏng"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Overhead_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "657": {
+    "id": "657",
+    "ten": "Giãn sườn ngồi thảm",
+    "en": "Seated Overhead Stretch",
+    "chinh": [
+      "Bụng"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e657_0",
+      "e657_1"
+    ],
+    "buoc": [
+      "Ngồi hai lòng bàn chân chạm nhau, một tay tựa sàn, tay kia sau đầu",
+      "Nghiêng người sang phía tay chống rồi đổi bên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Seated_Overhead_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "669": {
+    "id": "669",
+    "ten": "Giãn vai",
+    "en": "Shoulder Stretch",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e669_0",
+      "e669_1"
+    ],
+    "buoc": [
+      "Đưa một cánh tay ngang trước ngực",
+      "Dùng tay kia đỡ nhẹ rồi đổi bên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Shoulder_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "678": {
+    "id": "678",
+    "ten": "Giãn cổ bên",
+    "en": "Side Neck Stretch",
+    "chinh": [
+      "Cổ"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e678_0",
+      "e678_1"
+    ],
+    "buoc": [
+      "Ngồi thẳng và thả lỏng vai",
+      "Nghiêng đầu nhẹ sang bên rồi về giữa"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Side_Neck_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "776": {
+    "id": "776",
+    "ten": "Giãn sườn đứng",
+    "en": "Standing Lateral Stretch",
+    "chinh": [
+      "Bụng"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e776_0",
+      "e776_1"
+    ],
+    "buoc": [
+      "Đứng hai chân vững, nâng tay qua đầu",
+      "Nghiêng thân sang bên trong tầm vừa phải rồi đổi bên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Standing_Lateral_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "841": {
+    "id": "841",
+    "ten": "Giãn tay sau",
+    "en": "Triceps Stretch",
+    "chinh": [
+      "Tay sau"
+    ],
+    "phu": [
+      "Lưng xô"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e841_0",
+      "e841_1"
+    ],
+    "buoc": [
+      "Đưa một tay qua đầu và gập khuỷu",
+      "Đỡ khuỷu nhẹ bằng tay kia, đổi bên"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Triceps_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "850": {
+    "id": "850",
+    "ten": "Giãn lưng trên",
+    "en": "Upper Back Stretch",
+    "chinh": [
+      "Lưng giữa"
+    ],
+    "phu": [
+      "Lưng giữa"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e850_0",
+      "e850_1"
+    ],
+    "buoc": [
+      "Đưa hai tay trước thân",
+      "Vươn tay về trước và thả lỏng vai"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Upper_Back_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "854": {
+    "id": "854",
+    "ten": "Vươn người lên cao",
+    "en": "Upward Stretch",
+    "chinh": [
+      "Vai"
+    ],
+    "phu": [
+      "Ngực",
+      "Lưng xô"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e854_0",
+      "e854_1"
+    ],
+    "buoc": [
+      "Đứng vững, đưa tay lên",
+      "Vươn nhẹ lên cao rồi hạ chậm"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Upward_Stretch",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "615": {
+    "id": "615",
+    "ten": "Nhảy dây",
+    "en": "Rope Jumping",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [
+      "Bắp chân",
+      "Đùi sau"
+    ],
+    "dung_cu": "Dây nhảy",
+    "do_kho": "Trung bình",
+    "anh": [
+      "e615_0",
+      "e615_1"
+    ],
+    "buoc": [
+      "Cầm hai tay nắm, để dây phía sau chân",
+      "Xoay dây bằng cổ tay và nhảy thấp, tiếp đất nhẹ"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Rope_Jumping",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "833": {
+    "id": "833",
+    "ten": "Đi bộ hoặc chạy đường mòn",
+    "en": "Trail Running/Walking",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [
+      "Bắp chân",
+      "Mông",
+      "Đùi sau"
+    ],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e833_0",
+      "e833_1"
+    ],
+    "buoc": [
+      "Chọn cung đường phù hợp và kiểm tra mặt đường",
+      "Bước đều, điều chỉnh tốc độ theo địa hình"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Trail_Running_Walking",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 60,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "858": {
+    "id": "858",
+    "ten": "Đi bộ trên máy",
+    "en": "Walking, Treadmill",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [
+      "Bắp chân",
+      "Mông",
+      "Đùi sau"
+    ],
+    "dung_cu": "Máy tập",
+    "do_kho": "Người mới",
+    "anh": [
+      "e858_0",
+      "e858_1"
+    ],
+    "buoc": [
+      "Kiểm tra dây an toàn của máy, bắt đầu chậm",
+      "Bước đều, giảm tốc trước khi dừng"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Walking_Treadmill",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 60,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "372": {
+    "id": "372",
+    "ten": "Chạy chậm trên máy",
+    "en": "Jogging, Treadmill",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [
+      "Mông",
+      "Đùi sau"
+    ],
+    "dung_cu": "Máy tập",
+    "do_kho": "Người mới",
+    "anh": [
+      "e372_0",
+      "e372_1"
+    ],
+    "buoc": [
+      "Gắn khóa an toàn và khởi động chậm",
+      "Tăng tốc từ từ, giữ nhịp thoải mái rồi giảm tốc"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Jogging_Treadmill",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 60,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "621": {
+    "id": "621",
+    "ten": "Chạy trên máy",
+    "en": "Running, Treadmill",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [
+      "Bắp chân",
+      "Mông",
+      "Đùi sau"
+    ],
+    "dung_cu": "Máy tập",
+    "do_kho": "Người mới",
+    "anh": [
+      "e621_0",
+      "e621_1"
+    ],
+    "buoc": [
+      "Gắn khóa an toàn và bắt đầu ở tốc độ thấp",
+      "Chạy với nhịp kiểm soát được rồi giảm tốc dần"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Running_Treadmill",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 60,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "89": {
+    "id": "89",
+    "ten": "Đạp xe tại chỗ",
+    "en": "Bicycling, Stationary",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [
+      "Bắp chân",
+      "Mông",
+      "Đùi sau"
+    ],
+    "dung_cu": "Máy tập",
+    "do_kho": "Người mới",
+    "anh": [
+      "e89_0",
+      "e89_1"
+    ],
+    "buoc": [
+      "Chỉnh yên và đặt hai chân lên bàn đạp",
+      "Đạp đều, giữ thân ổn định"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Bicycling_Stationary",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 60,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "261": {
+    "id": "261",
+    "ten": "Máy đi bộ elip",
+    "en": "Elliptical Trainer",
+    "chinh": [
+      "Đùi trước"
+    ],
+    "phu": [
+      "Bắp chân",
+      "Mông",
+      "Đùi sau"
+    ],
+    "dung_cu": "Máy tập",
+    "do_kho": "Trung bình",
+    "anh": [
+      "e261_0",
+      "e261_1"
+    ],
+    "buoc": [
+      "Đặt chân lên bàn đạp và nắm tay vịn",
+      "Di chuyển chân đều theo quỹ đạo máy"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Elliptical_Trainer",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 60,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Kiểm tra điểm tựa và dụng cụ. Dừng khi đau.",
+    "de": "Giảm biên độ và thời gian giữ"
+  },
+  "337": {
+    "id": "337",
+    "ten": "Bò tay ra trước",
+    "en": "Inchworm",
+    "chinh": [
+      "Đùi sau"
+    ],
+    "phu": [],
+    "dung_cu": "Không dụng cụ",
+    "do_kho": "Người mới",
+    "anh": [
+      "e337_0",
+      "e337_1"
+    ],
+    "buoc": [
+      "Đứng rồi gập hông đưa tay xuống sàn",
+      "Bước tay ra tư thế chống tay, thu chân dần lại"
+    ],
+    "nguon": "https://github.com/yuhonas/free-exercise-db/tree/main/exercises/Inchworm",
+    "hiep": 1,
+    "lan": 0,
+    "giay": 15,
+    "nghi": 30,
+    "tho": "Thở đều, tránh nín thở.",
+    "loi": "Ép quá tầm hoặc giật người.",
+    "an_toan": "Dừng khi đau. Chọn biên độ thoải mái.",
+    "de": "Giảm biên độ và thời gian giữ"
+  }
+}
